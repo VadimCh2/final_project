@@ -6,4 +6,4 @@ app = FastAPI(
     title='final project'
 )
 
-app.include_router(api_router, tags=['BOOKS'])
+app.include_router(api_router, tags=['Tours'])
